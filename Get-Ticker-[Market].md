@@ -1,4 +1,4 @@
-# GET ticker
+# GET get-ticker
 ## Permission
 All API users.
 ### Parameters
