@@ -31,7 +31,7 @@ Parameters**
 			<td>qty</td>
 			<td>string</td>
 			<td>true</td>
-			<td>BUY / SELL</td>
+			<td></td>
 			<td></td>
 		</tr>
 		<tr>
