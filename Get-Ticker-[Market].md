@@ -16,8 +16,8 @@ All API users.
 			<td>symbol</td>
 			<td>string</td>
 			<td>true</td>
-			<td>the code of symbol, or al</td>
-			<td>all = all symbols</td>
+			<td>the code of symbol</td>
+			<td></td>
 		</tr>
 </thead>
 </table>
