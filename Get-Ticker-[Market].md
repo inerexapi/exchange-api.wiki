@@ -1,4 +1,4 @@
-# GET orderbook
+# GET ticker
 ## Permission
 All API users.
 ### Parameters
