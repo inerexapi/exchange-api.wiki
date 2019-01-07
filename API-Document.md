@@ -37,7 +37,7 @@ can access everything except for TRADE routes.</li>
 </ul>
 
 ## Verification
-Sign Verification
+<a href="https://github.com/inerexapi/exchange-api/wiki/Sign-Verification" target="_blank" >Sign Verification</a>
 
 ## Inerex API
-REST API
+<a href="https://github.com/inerexapi/exchange-api/wiki/Rest-Api" target="_blank" >REST API</a>
