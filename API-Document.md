@@ -10,7 +10,7 @@
 	<li>Any endpoint can return an ERROR; the error payload is as follows:</li>
 </ul>
 <div class="highlight highlight-source-js"><pre>{
-  <span class="pl-s"><span class="pl-pds">"</span>status<span class="pl-pds">"</span></span><span class="pl-k">:</span> <span class="pl-k">-</span><span class="pl-c1">error</span>,
+  <span class="pl-s"><span class="pl-pds">"</span>status<span class="pl-pds">"</span></span><span class="pl-k">:</span> <span class="pl-k"></span><span class="pl-c1">error</span>,
   <span class="pl-s"><span class="pl-pds">"</span>description<span class="pl-pds">"</span></span><span class="pl-k">:</span> <span class="pl-s"><span class="pl-pds">"</span>Invalid symbol.<span class="pl-pds">"</span></span>
 }</pre></div>
 <ul>
