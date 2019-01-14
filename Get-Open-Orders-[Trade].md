@@ -1,4 +1,6 @@
 ### POST open-orders
+Get all open orders on a symbol. Careful when accessing this with no symbol.
+
 ### Permission
 **Trade APIs are private. When using trade APIs, you need API ID and Secret has trade permission.**
 **Parameters**
