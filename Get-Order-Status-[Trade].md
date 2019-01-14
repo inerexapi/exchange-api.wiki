@@ -1,4 +1,6 @@
 ### POST order-info
+Get the order info in detail like how many qty have filled. 
+
 ### Permission
 **Trade APIs are private. When using trade APIs, you need to API ID and Secret has trade permission.**
 
