@@ -1,4 +1,6 @@
 ### POST create-order
+This api use for send in a new order.
+
 ### Permission
 **Trade APIs are private. When using trade APIs, you need to API ID and Secret has trade permission.
 Parameters**
