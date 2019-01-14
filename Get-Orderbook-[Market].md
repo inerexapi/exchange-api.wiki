@@ -1,4 +1,5 @@
 ### GET get-order-book
+Get order book for a specific symbol.
 ### Permission
 **All API users.**
 **Parameters**
