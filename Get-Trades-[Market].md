@@ -1,4 +1,5 @@
 ### GET get-trade
+Get all the trades info for a specific symbol.
 
 ### Permission
 All API users.
