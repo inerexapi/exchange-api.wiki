@@ -1,4 +1,5 @@
 ### POST get-balance
+Get the account balance for a specific account and currency.
 
 ### Permission
 **Trade APIs are private. When using trade APIs, you need to API ID and Secret has trade permission.**
