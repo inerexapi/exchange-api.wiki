@@ -1,4 +1,6 @@
 # GET get-ticker
+Get best price/qty on the order book for a symbol.
+
 ## Permission
 All API users.
 ### Parameters
