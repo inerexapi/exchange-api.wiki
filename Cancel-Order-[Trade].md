@@ -1,4 +1,6 @@
 ### POST cancel-order
+This api use for cancel an active order.
+
 ### Permission
 **Trade APIs are private. When using trade APIs, you need API ID and Secret has trade permission.**
 ### Parameters
