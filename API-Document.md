@@ -1,7 +1,7 @@
 <h1>General API Information</h1>
 
 <ul>
-	<li>The base endpoint is: <strong>http://interex.stage02.obdemo.com:3007/</strong></li>
+	<li>The base endpoint is: <strong>https://api.inerex.io/</strong></li>
 	<li>All endpoints return either a JSON object or array.</li>
 	<li>Data is returned in <strong>ascending</strong> order. Oldest first, newest last.</li>
 	<li>All time and timestamp related fields are in milliseconds.</li>
