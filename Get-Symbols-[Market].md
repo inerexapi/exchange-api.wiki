@@ -1,4 +1,6 @@
 ### GET symbol
+Get best price/qty on the order book for all the inerex symbols 
+
 
 ### Permission
 All API users.
